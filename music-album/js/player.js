@@ -114,6 +114,24 @@ const songs = [
     title: "Bande Hain Hum",
     artist: "A.R. Rahman",
     file: "songs/17-Bande-Hain-Hum.mp3"
+  },
+   {
+    id: 18,
+    title: "Tulsishyam",
+    artist: "A.R. Rahman",
+    file: "songs/18-Tulsishyam.mp3"
+  },
+    {
+    id: 19,
+    title: "Dhanya",
+    artist: "A.R. Rahman",
+    file: "songs/19-Dhanya.mp3"
+  },
+    {
+    id: 20,
+    title: "Bhajan-vina",
+    artist: "A.R. Rahman",
+    file: "songs/20-Bhajan-vina.mp3"
   }
 ];
 
